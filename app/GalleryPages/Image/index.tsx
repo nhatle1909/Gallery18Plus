@@ -29,6 +29,7 @@ export default function GalleryImageScreen() {
           path: album.id
         })
       }
+      
     }
     setData(result.sort((a, b) => a.name.localeCompare(b.name)));
   }
